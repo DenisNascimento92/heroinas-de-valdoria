@@ -1,4 +1,4 @@
-# Heroínas de Valdória
+# Valdória
 
 Jogo pronto para o navegador: https://denisnascimento92.github.io/heroinas-de-valdoria/
 
