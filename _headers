@@ -1,2 +1,5 @@
+# no-transform: a Cloudflare não acrescenta nada à página, nem o medidor de visitas dela, que leria o endereço da passagem.
+/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
 /versao.txt
   Access-Control-Allow-Origin: https://denisnascimento92.github.io
