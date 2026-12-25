@@ -1,0 +1,7 @@
+{
+  // Cloudflare: cada envio para o main publica o jogo em jogo.valdoria.com.br.
+  "name": "valdoria-jogo",
+  "compatibility_date": "2026-12-25",
+  "assets": { "directory": "." },
+  "routes": [{ "pattern": "jogo.valdoria.com.br", "custom_domain": true }]
+}
